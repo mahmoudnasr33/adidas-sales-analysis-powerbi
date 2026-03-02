@@ -25,3 +25,23 @@ To build an interactive Power BI dashboard analyzing Adidas sales performance ac
 - ## Dashboard
 
 <img width="1467" height="795" alt="Dashboard" src="https://github.com/user-attachments/assets/a164fe36-3720-4d2f-8b82-97ae54133585" />
+
+## Project Insights
+
+- Gross sales reached $217.6M while net sales totaled $190.4M.
+- Bikes category dominates net sales performance.
+- Alexandria and Cairo show strong sales contribution.
+- Monthly sales remain relatively stable with minor seasonal variation.
+
+## Final Conclusion
+
+The dashboard provides a comprehensive view of Adidas sales performance across multiple dimensions. 
+It supports strategic decision-making by identifying top-performing categories, cities, and time trends.
+
+## Tools Used
+
+- Power BI
+- Power Query
+- DAX Measures
+- Data Modeling
+- Data Visualization
