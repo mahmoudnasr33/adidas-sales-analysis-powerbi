@@ -13,3 +13,15 @@ To build an interactive Power BI dashboard analyzing Adidas sales performance ac
 - What are the monthly sales trends?
 
 - Dashboard Interaction <a href="https://github.com/mahmoudnasr33/adidas-sales-analysis-powerbi/blob/main/Dashboard.png">View Dashboard</a>
+
+## Process
+
+- Cleaned and transformed data using Power Query.
+- Created calculated measures (Gross Sales, Net Sales, Discount Value, Quantity).
+- Built dynamic visuals including map, bar charts, and monthly trend analysis.
+- Applied slicers for Year and Category filtering.
+- Designed a professional interactive dashboard layout.
+
+- ## Dashboard
+
+<img width="1467" height="795" alt="Dashboard" src="https://github.com/user-attachments/assets/a164fe36-3720-4d2f-8b82-97ae54133585" />
